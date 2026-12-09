@@ -7,6 +7,12 @@ electrolitos usando exclusivamente los documentos cargados en `data/`.
 El sistema usa FastAPI, búsqueda TF-IDF con scikit-learn y Llama mediante
 Hugging Face Inference.
 
+## Notebook de fine-tuning
+
+`colab_finetune_lora.ipynb` es un ejercicio independiente para ajustar con LoRA
+un asistente del curso UTZAC. No forma parte de la API de análisis de sangre;
+esta usa RAG y Hugging Face Inference.
+
 ## Aviso importante
 
 Este asistente no realiza diagnósticos ni sustituye la atención médica.
