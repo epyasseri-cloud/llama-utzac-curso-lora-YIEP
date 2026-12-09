@@ -1,0 +1,76 @@
+# GUÍA DE REFERENCIA DE EXÁMENES DE SANGRE
+
+Uso informativo.
+
+AVISO: Los rangos varían según el laboratorio, la edad, el sexo, el embarazo y
+el método de medición. Siempre use el rango impreso en su reporte. Un valor
+fuera de rango no es un diagnóstico; debe interpretarlo un médico.
+
+## Glucosa y diabetes
+
+Glucosa en ayuno (ayuno de 8 horas): normal 70-99 mg/dL; prediabetes 100-125 mg/dL;
+diabetes 126 mg/dL o más. Se confirma con una segunda medición en otro día.
+Hipoglucemia: menos de 70 mg/dL; menos de 54 mg/dL es grave.
+Hemoglobina glucosilada HbA1c: normal menos de 5.7%; prediabetes 5.7-6.4%;
+diabetes 6.5% o más.
+Glucosa al azar de 200 mg/dL o más con síntomas como sed y orina frecuente
+sugiere diabetes.
+
+## Lípidos
+
+Idealmente con ayuno de 9-12 horas.
+Colesterol total: deseable menos de 200 mg/dL; limítrofe 200-239 mg/dL;
+alto 240 mg/dL o más.
+LDL: óptimo menos de 100 mg/dL; casi óptimo 100-129; limítrofe 130-159;
+alto 160-189; muy alto 190 o más. La meta es individual y depende del riesgo
+cardiovascular.
+HDL: bajo menos de 40 mg/dL en hombres y menos de 50 mg/dL en mujeres;
+60 mg/dL o más se considera protector.
+Triglicéridos: normal menos de 150 mg/dL; limítrofe 150-199; alto 200-499;
+muy alto 500 o más. Los valores muy altos tienen riesgo de pancreatitis.
+
+## Biometría hemática: serie roja
+
+Eritrocitos: hombres 4.5-5.9 millones por microlitro;
+mujeres 4.0-5.2 millones por microlitro.
+Hemoglobina: hombres 13.5-17.5 g/dL; mujeres 12.0-15.5 g/dL.
+Hematocrito: hombres 41-50%; mujeres 36-48%.
+Valores por debajo del límite inferior pueden sugerir anemia.
+Hemoglobina menor de 13 g/dL en hombres y menor de 12 g/dL en mujeres
+puede indicar anemia, pero la causa debe investigarse.
+
+## Serie blanca y plaquetas
+
+Leucocitos: 4,500-11,000 por microlitro. Valores mayores de 11,000 pueden
+relacionarse con infección, inflamación, estrés o medicamentos. Valores menores
+de 4,500 pueden relacionarse con infecciones virales, medicamentos u otras causas.
+Plaquetas: 150,000-450,000 por microlitro. Las plaquetas bajas aumentan el
+riesgo de sangrado. Las plaquetas altas pueden relacionarse con inflamación,
+deficiencia de hierro u otras causas.
+
+## Función renal
+
+BUN o nitrógeno ureico: 7-20 mg/dL.
+Urea: 15-45 mg/dL. La urea es aproximadamente BUN multiplicado por 2.14;
+confirme cuál componente reporta el laboratorio.
+Creatinina: hombres 0.6-1.2 mg/dL; mujeres 0.5-1.1 mg/dL.
+eGFR: 90 mL/min/1.73 m² o más es normal; 60-89 indica disminución leve;
+menos de 60 durante tres meses o más sugiere enfermedad renal crónica.
+Ácido úrico: hombres 3.4-7.0 mg/dL; mujeres 2.4-6.0 mg/dL.
+Valores altos aumentan el riesgo de gota.
+
+## Función hepática
+
+ALT: aproximadamente 7-56 U/L.
+AST: aproximadamente 10-40 U/L.
+Los límites varían mucho entre laboratorios y por sexo. ALT elevada orienta
+a posible afectación hepática. AST puede aumentar por ejercicio intenso o lesión muscular.
+Bilirrubina total: 0.2-1.2 mg/dL. Una elevación puede relacionarse con
+ictericia, problemas hepáticos o biliares.
+
+## Electrolitos
+
+Sodio: 135-145 mEq/L. Menos de 135 es hiponatremia y más de 145 es hipernatremia.
+Potasio: 3.5-5.0 mEq/L. Menos de 3.5 es bajo y más de 5.0 es alto.
+Ambos pueden afectar el ritmo cardíaco.
+Calcio total: 8.5-10.2 mg/dL. Menos de 8.5 es bajo y más de 10.2 es alto.
