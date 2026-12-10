@@ -13,7 +13,7 @@ import os
 import sys
 import requests
 
-API_URL = os.environ.get("API_URL", "http://localhost:7860")
+API_URL = os.environ.get("API_URL", "https://llama-utzac-curso-lora-yiep.onrender.com")
 
 # Cada caso: (descripción, pregunta, validación)
 # La validación es una función que recibe la respuesta JSON y regresa (ok: bool, motivo: str)
@@ -87,7 +87,13 @@ CASES = [
 
     ("Endpoint de salud responde correctamente",
      None,  # caso especial: prueba /health, no /ask
-     lambda r: (r.get("status") == "ok" and r.get("chunks_loaded", 0) > 0, "Health check debe reportar chunks cargados")),
+     lambda r: (
+         r.get("status") == "ok"
+         and r.get("chunks_loaded", 0) > 0
+         and r.get("llm_configured") is True
+         and bool(r.get("models")),
+         "Health check debe reportar RAG y proveedor LLM configurados",
+     )),
 ]
 
 

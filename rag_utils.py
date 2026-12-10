@@ -20,6 +20,16 @@ CHUNK_OVERLAP = 60     # solape entre sub-fragmentos consecutivos
 # Si el mejor resultado NO supera este valor, se considera "no encontrado".
 NOT_FOUND_THRESHOLD = 0.08
 
+# Generic clinical wording alone is not enough to treat a question as covered.
+GENERIC_QUERY_TERMS = {
+    "análisis", "analisis", "examen", "exámenes", "examenes", "sangre",
+    "resultado", "resultados", "rango", "rangos", "normal", "normales",
+    "valor", "valores", "nivel", "niveles", "prueba", "pruebas", "reporte",
+    "laboratorio", "indica", "indican", "significa", "tengo", "tiene",
+    "según", "segun", "cuál", "cual", "cuántos", "cuantos", "mi",
+    "alto", "alta", "elevado", "elevada",
+}
+
 # Lista breve de stopwords en español para mejorar la calidad de la búsqueda.
 SPANISH_STOPWORDS = [
     "de", "la", "que", "el", "en", "y", "a", "los", "del", "se", "las",
@@ -149,6 +159,15 @@ class RAGIndex:
 
     def search(self, query: str, top_k: int = 3) -> dict:
         """Busca los fragmentos más relevantes. Devuelve found=False si nada supera el umbral."""
+        analyzer = self.word_vectorizer.build_analyzer()
+        query_terms = {
+            term
+            for term in analyzer(query)
+            if " " not in term and term not in GENERIC_QUERY_TERMS
+        }
+        if not query_terms:
+            return {"found": False, "context": "", "sources": []}
+
         word_sims = cosine_similarity(self.word_vectorizer.transform([query]), self.word_matrix)[0]
         char_sims = cosine_similarity(self.char_vectorizer.transform([query]), self.char_matrix)[0]
         # Más peso a palabras completas (mejor para distinguir tema relevante
@@ -164,6 +183,12 @@ class RAGIndex:
 
         top_indices = similarities.argsort()[::-1][:top_k]
         top_indices = [i for i in top_indices if similarities[i] >= NOT_FOUND_THRESHOLD]
+
+        if not any(
+            query_terms.intersection(analyzer(self.chunks[i]["text"]))
+            for i in top_indices
+        ):
+            return {"found": False, "context": "", "sources": []}
 
         results = [self.chunks[i] for i in top_indices]
         context = "\n\n---\n\n".join(r["text"] for r in results)
